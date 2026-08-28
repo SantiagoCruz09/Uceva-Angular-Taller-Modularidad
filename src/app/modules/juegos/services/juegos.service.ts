@@ -26,7 +26,14 @@ import { Game } from '../interfaces/juegos.interface';
   providedIn: 'root',
 })
 export class JuegosService {
+  /**
+   * Cliente HTTP inyectado para realizar peticiones a la API.
+   */
   private http = inject(HttpClient);
+
+  /**
+   * URL base de la API de FreeToGame.
+   */
   private apiUrl = 'https://www.freetogame.com/api/games';
 
   /**
