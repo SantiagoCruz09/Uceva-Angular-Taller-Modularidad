@@ -13,4 +13,12 @@ describe('ProveedoresService', () => {
   it('should be created', () => {
     expect(service).toBeTruthy();
   });
+
+  it('getAllProveedores debería retornar un Observable con proveedores', () => {
+    service.getAllProveedores().subscribe((proveedores) => {
+      expect(proveedores).toBeDefined();
+      expect(Array.isArray(proveedores)).toBe(true);
+      expect(proveedores.length).toBeGreaterThan(0);
+    });
+  });
 });

@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-
+import { COURSES } from '../../../core/config/cursos.config';
 import { CursosService } from './cursos.service';
 
 describe('CursosService', () => {
@@ -12,5 +12,12 @@ describe('CursosService', () => {
 
   it('should be created', () => {
     expect(service).toBeTruthy();
+  });
+
+  it('debería retornar todos los cursos', () => {
+    service.getAllCourses().subscribe((courses) => {
+      expect(courses).toEqual(COURSES);
+      expect(courses.length).toBeGreaterThan(0);
+    });
   });
 });
