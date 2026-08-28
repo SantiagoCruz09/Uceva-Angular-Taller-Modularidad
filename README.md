@@ -187,7 +187,7 @@ Durante el desarrollo de este taller se utilizó Claude (Anthropic) como herrami
 - Guiar el proceso de generación de interfaces con quicktype.io a partir de datos reales de la API.
 - Reforzar buenas prácticas de documentación (JSDoc/Compodoc) y control de versiones con Git.
 
-Todo el código fue escrito, revisado, probado y ajustado manualmente, verificando su funcionamiento en el navegador y en consola en cada paso. La IA se usó como apoyo para entender la lógica y los conceptos de Angular (módulos, servicios, interfaces, HttpClient), no como sustituto del aprendizaje ni del desarrollo propio.## 🤖 Uso de Inteligencia Artificial
+Todo el código fue escrito, revisado, probado y ajustado manualmente, verificando su funcionamiento en el navegador y en consola en cada paso. La IA se usó como apoyo para entender la lógica y los conceptos de Angular (módulos, servicios, interfaces, HttpClient), no como sustituto del aprendizaje ni del desarrollo propio.
 
 
 ## 🔗 Repositorio
