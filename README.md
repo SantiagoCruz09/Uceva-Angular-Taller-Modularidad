@@ -126,3 +126,58 @@ src/app/modules/users/components/table-users/
 - Todos los componentes deben pertenecer a un NgModule
 - Mantener una estructura clara favorece la escalabilidad y mantenibilidad
 - Usar Angular CLI evita errores de configuración manual
+
+
+                            Documentacón consumo de api consultada
+
+Integrantes 
+Santiago Alejandro Santacruz Cuellar
+Juan Felipe Castro Marulanda
+
+
+# Módulos desarrollados
+
+Como parte del Taller 2 - Modularidad, se agregaron 3 módulos nuevos sobre la base del proyecto original:
+
+### Sección 1 — Datos desde Core Config
+
+- **Cursos** (`/cursos`): listado de cursos académicos, con datos definidos en `core/config/cursos.config.ts`.
+- **Proveedores** (`/proveedores`): listado de proveedores, con datos definidos en `core/config/proveedores.config.ts`.
+
+### Sección 2 — Consumo de API externa
+
+- **Juegos** (`/juegos`): listado de videojuegos gratuitos, obtenido en tiempo real desde una API pública.
+
+## 📡 API consultada
+
+**Nombre:** FreeToGame API (Free-To-Play Games Database API)
+
+**Documentación oficial:** https://www.freetogame.com/api-doc
+
+**Endpoint utilizado:**
+
+GET https://www.freetogame.com/api/games
+
+
+**Autenticación:** No requiere API key ni registro.
+
+**Descripción:** Devuelve un listado de videojuegos gratuitos (free-to-play), incluyendo título, género, plataforma, desarrollador, publisher, fecha de lanzamiento y enlaces a imagen y perfil del juego.
+
+**Uso en el proyecto:** El módulo `Juegos` consume este endpoint mediante `HttpClient` desde `JuegosService`, y muestra los resultados en una tabla con badges de color según el género de cada juego (los géneros no contemplados en el mapa de colores reciben un color por defecto, ya que la API puede agregar nuevas categorías sin previo aviso).
+
+**Interface generada con:** [quicktype.io](https://app.quicktype.io/), a partir de una muestra real del JSON devuelto por la API.
+
+## 📘 Documentación técnica
+
+El proyecto cuenta con documentación generada mediante Compodoc, con 100% de cobertura. Para generarla y visualizarla:
+
+```bash
+npm run compodoc
+npx compodoc -p tsconfig.doc.json -s
+```
+
+Luego abre `http://localhost:8080` en el navegador.
+
+## 🔗 Repositorio
+
+https://github.com/SantiagoCruz09/Uceva-Angular-Taller-Modularidad
