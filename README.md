@@ -178,6 +178,18 @@ npx compodoc -p tsconfig.doc.json -s
 
 Luego abre `http://localhost:8080` en el navegador.
 
+## 🤖 Uso de Inteligencia Artificial
+
+Durante el desarrollo de este taller se utilizó Claude (Anthropic) como herramienta de apoyo y guía de aprendizaje, principalmente para:
+
+- Explicar el funcionamiento de NgModules, Angular CLI y el patrón contenedor/presentación (page + table) usado en el proyecto base.
+- Resolver errores de compilación y configuración encontrados durante el desarrollo (por ejemplo, el manejo de sufijos de archivo en Angular CLI 20, y la migración de RestCountries a FreeToGame tras la deprecación de la API original).
+- Guiar el proceso de generación de interfaces con quicktype.io a partir de datos reales de la API.
+- Reforzar buenas prácticas de documentación (JSDoc/Compodoc) y control de versiones con Git.
+
+Todo el código fue escrito, revisado, probado y ajustado manualmente, verificando su funcionamiento en el navegador y en consola en cada paso. La IA se usó como apoyo para entender la lógica y los conceptos de Angular (módulos, servicios, interfaces, HttpClient), no como sustituto del aprendizaje ni del desarrollo propio.## 🤖 Uso de Inteligencia Artificial
+
+
 ## 🔗 Repositorio
 
 https://github.com/SantiagoCruz09/Uceva-Angular-Taller-Modularidad
