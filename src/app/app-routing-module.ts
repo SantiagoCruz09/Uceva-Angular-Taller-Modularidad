@@ -11,6 +11,15 @@ const routes: Routes = [
     loadChildren: () => import('./modules/products/products-module').then(m => m.ProductsModule)
   },
   {
+    path: 'cursos',
+    loadChildren: () => import('./modules/cursos/cursos-module').then(m => m.CursosModule)
+  },
+  {
+  path: 'proveedores',
+  loadChildren: () => import('./modules/proveedores/proveedores-module').then(m => m.ProveedoresModule)
+},
+
+  {
     path: '**',
     redirectTo: 'users'
   },
