@@ -18,6 +18,6 @@ export const NAVBAR_ITEMS: NavbarItem[] = [
     { label: 'Productos', url: '/products' },
     { label: 'Cursos', url: '/cursos' },
     { label: 'Proveedores', url: '/proveedores' },
-    
+    { label: 'Juegos', url: '/juegos' },
     //crear modulos
 ] 

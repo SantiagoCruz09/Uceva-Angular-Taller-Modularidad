@@ -1,0 +1,29 @@
+<table class="table table-striped border">
+	<thead>
+		<tr>
+			<th scope="col">Id</th>
+			<th scope="col">Título</th>
+			<th scope="col">Género</th>
+			<th scope="col">Plataforma</th>
+			<th scope="col">Desarrollador</th>
+			<th scope="col">Lanzamiento</th>
+		</tr>
+	</thead>
+	<tbody>
+		@for (juego of juegos; track juego.id) {
+			<tr>
+				<th scope="row">{{ juego.id }}</th>
+				<td>{{ juego.title }}</td>
+				<td>
+					<app-badge 
+						[text]="juego.genre"
+						[type]="getGenreBadge(juego.genre)">
+					</app-badge>
+				</td>
+				<td>{{ juego.platform }}</td>
+				<td>{{ juego.developer }}</td>
+				<td>{{ juego.release_date }}</td>
+			</tr>
+		}
+	</tbody>
+</table>
