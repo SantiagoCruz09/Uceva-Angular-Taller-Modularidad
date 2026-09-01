@@ -64,7 +64,6 @@ Este modo permite generar la documentación técnica del proyecto a partir de lo
 El comando genera un sitio estático con la documentación del proyecto, incluyendo componentes, interfaces, tipos, módulos y diagramas de dependencias.
 
 ```npm run compodoc```
-
 ## ⚙️ Generación de Archivos con Angular CLI
 A continuación se presentan los comandos más utilizados para generar módulos y componentes.
 
@@ -133,6 +132,7 @@ src/app/modules/users/components/table-users/
 Integrantes 
 Santiago Alejandro Santacruz Cuellar
 Juan Felipe Castro Marulanda
+Juan Esteban Tobon Diaz 
 
 
 # Módulos desarrollados
@@ -148,7 +148,7 @@ Como parte del Taller 2 - Modularidad, se agregaron 3 módulos nuevos sobre la b
 
 - **Juegos** (`/juegos`): listado de videojuegos gratuitos, obtenido en tiempo real desde una API pública.
 
-## 📡 API consultada
+## API consultada
 
 **Nombre:** FreeToGame API (Free-To-Play Games Database API)
 
@@ -167,7 +167,7 @@ GET https://www.freetogame.com/api/games
 
 **Interface generada con:** [quicktype.io](https://app.quicktype.io/), a partir de una muestra real del JSON devuelto por la API.
 
-## 📘 Documentación técnica
+##  Documentación técnica
 
 El proyecto cuenta con documentación generada mediante Compodoc, con 100% de cobertura. Para generarla y visualizarla:
 
@@ -178,7 +178,7 @@ npx compodoc -p tsconfig.doc.json -s
 
 Luego abre `http://localhost:8080` en el navegador.
 
-## 🤖 Uso de Inteligencia Artificial
+##  Uso de Inteligencia Artificial
 
 Durante el desarrollo de este taller se utilizó Claude (Anthropic) como herramienta de apoyo y guía de aprendizaje, principalmente para:
 
@@ -190,6 +190,6 @@ Durante el desarrollo de este taller se utilizó Claude (Anthropic) como herrami
 Todo el código fue escrito, revisado, probado y ajustado manualmente, verificando su funcionamiento en el navegador y en consola en cada paso. La IA se usó como apoyo para entender la lógica y los conceptos de Angular (módulos, servicios, interfaces, HttpClient), no como sustituto del aprendizaje ni del desarrollo propio.
 
 
-## 🔗 Repositorio
+##  Repositorio
 
 https://github.com/SantiagoCruz09/Uceva-Angular-Taller-Modularidad
